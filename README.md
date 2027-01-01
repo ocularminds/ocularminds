@@ -1,6 +1,6 @@
 ### AI agents have valid credentials. That doesn't make every action right.
 
-I'm Festus, founder of [Decionis](https://decionis.com), based in Gothenburg, Sweden.
+I'm Festus, founder of [Decionis](https://decionis.com): **action authorization infrastructure for AI agents**. I'm based in Gothenburg, Sweden.
 
 I saw this problem in banking before AI agents. Insiders and vendors used valid credentials to automate transactions at the wrong time, from the wrong place. Bulk salary payments stalled, or were approved and rejected in batches, because approvers were worn out. Go-lives slipped by months because a compliance officer wasn't confident enough to sign. The policy lived in people's heads, and audit logs were only asked for after something went wrong.
 
