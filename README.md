@@ -12,17 +12,16 @@ Decionis enforces guardrails before execution:
 
 Built for platform engineers deploying autonomous workflows and security leaders signing off on them.
 
-#### See it work
+#### Try it locally
 
 ```bash
 npx -y @decionis/agentsafe@1 test
 ```
 
-Six adversarial requests go to a synthetic target on your machine. Without [AgentSafe](https://github.com/decionis/agentsafe), all six get through. With it enforcing, none do. Nothing real is called. Needs Node.js 22.14 or later.
+Runs six simulated adversarial calls locally against a mock endpoint (requires Node 22.14+). Without enforcement, all six pass; with [AgentSafe](https://github.com/decionis/agentsafe), active, every call is blocked safely.
+Prefer zero setup? Test a signed receipt in the [online sandbox](https://decionis.com/sandbox).
 
-No Node? [Inspect a signed decision in the sandbox](https://decionis.com/sandbox).
-
-#### Available through
+#### Ecosystem & Docs
 
 [LangChain docs](https://github.com/langchain-ai/docs/pull/8866) · [Envoy Gateway docs](https://github.com/envoyproxy/gateway/pull/9714) · [WinGet](https://github.com/microsoft/winget-pkgs/pull/513579)
 
