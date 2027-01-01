@@ -17,6 +17,6 @@ It sends six adversarial requests to a synthetic target on your machine, with an
 - [proxies](https://github.com/ocularminds/proxies): proves a phone is on site before a QR-code action is allowed
 - [blazra](https://github.com/ocularminds/blazra): keeps one Kubernetes Deployment's image up to date, with access to nothing else
 
-**Merged upstream:** [LangChain docs](https://github.com/langchain-ai/docs/pull/8866) · [Envoy Gateway docs](https://github.com/envoyproxy/gateway/pull/9714)
+**Merged upstream:** [LangChain docs](https://github.com/langchain-ai/docs/pull/8866) · [Envoy Gateway docs](https://github.com/envoyproxy/gateway/pull/9714) · [Decionis CLI on WinGet](https://github.com/microsoft/winget-pkgs/pull/513579)
 
 [Try the sandbox](https://decionis.com/sandbox) · [LinkedIn](https://www.linkedin.com/in/festusjejelowo)
