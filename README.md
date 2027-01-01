@@ -1,6 +1,6 @@
 ### AI agents have valid credentials. That doesn't make every action right.
 
-I'm Festus. I build [Decionis](https://decionis.com) from Gothenburg, Sweden.
+I'm Festus, founder of [Decionis](https://decionis.com), based in Gothenburg, Sweden.
 
 AI agents now issue refunds, run migrations and ship deploys with valid credentials, so identity alone can't tell a wrong action from a right one. Decionis checks each action against your policy before it runs, sends exceptions to a person you name, and keeps a signed record you can verify offline.
 
