@@ -18,7 +18,9 @@ Built for platform engineers deploying autonomous workflows and security leaders
 npx -y @decionis/agentsafe@1 test
 ```
 
-Runs six simulated adversarial calls locally against a mock endpoint (requires Node 22.14+). Without enforcement, all six pass; with [AgentSafe](https://github.com/decionis/agentsafe), active, every call is blocked safely.
+Runs six simulated adversarial calls locally against a mock endpoint (requires Node 22.14+). 
+Without enforcement, all six pass; with [AgentSafe](https://github.com/decionis/agentsafe), active, every call is blocked safely.
+
 Prefer zero setup? Test a signed receipt in the [online sandbox](https://decionis.com/sandbox).
 
 #### Ecosystem & Docs
