@@ -1,8 +1,8 @@
-### AI agents have valid credentials. That doesn't make every action right.
+### Valid credentials don't make every agent action safe.
 
 I'm Festus, founder of [Decionis](https://decionis.com): **action authorization infrastructure for AI agents**. I'm based in Gothenburg, Sweden.
 
-I saw this problem in banking before AI agents. Insiders and vendors used valid credentials to automate transactions at the wrong time, from the wrong place. Bulk salary payments stalled, or were approved and rejected in batches, because approvers were worn out. Go-lives slipped by months because a compliance officer wasn't confident enough to sign. The policy lived in people's heads, and audit logs were only asked for after something went wrong.
+Even with valid credentials, manual approvals and unwritten rules caused major banking delays and risky automated transactions before AI agents existed. Today, autonomous systems process refunds, migrate schemas, and deploy code, making those exact control gaps far more dangerous.
 
 AI agents now issue refunds, run migrations and ship deploys, so the same gaps matter more. Decionis closes them in three ways:
 
@@ -10,7 +10,7 @@ AI agents now issue refunds, run migrations and ship deploys, so the same gaps m
 - **A person you name decides the exceptions.** They see the few that need judgment, not every request.
 - **Every decision leaves a signed record.** Anyone can verify it offline, before there's an incident to explain.
 
-It's for platform teams shipping AI agents, and the risk teams who sign off on them.
+Built for platform engineers deploying autonomous workflows and security leaders signing off on them.
 
 #### See it work
 
