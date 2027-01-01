@@ -2,21 +2,28 @@
 
 I'm Festus, founder of [Decionis](https://decionis.com), based in Gothenburg, Sweden.
 
-AI agents now issue refunds, run migrations and ship deploys with valid credentials, so identity alone can't tell a wrong action from a right one. Decionis checks each action against your policy before it runs, sends exceptions to a person you name, and keeps a signed record you can verify offline.
+I saw this problem in banking before AI agents. Insiders and vendors used valid credentials to automate transactions at the wrong time, from the wrong place. Bulk salary payments stalled, or were approved and rejected in batches, because approvers were worn out. Go-lives slipped by months because a compliance officer wasn't confident enough to sign. The policy lived in people's heads, and audit logs were only asked for after something went wrong.
 
-**See it work** (Node.js 22.14 or later)
+AI agents now issue refunds, run migrations and ship deploys, so the same gaps matter more. Decionis closes them in three ways:
+
+- **Your policy decides the routine.** It's written down and checked before each action runs.
+- **A person you name decides the exceptions.** They see the few that need judgment, not every request.
+- **Every decision leaves a signed record.** Anyone can verify it offline, before there's an incident to explain.
+
+It's for platform teams shipping AI agents, and the risk teams who sign off on them.
+
+#### See it work
 
 ```bash
 npx -y @decionis/agentsafe@1 test
 ```
 
-It sends six adversarial requests to a synthetic target on your machine, with and without [AgentSafe](https://github.com/decionis/agentsafe) in the way. Nothing real is called.
+Six adversarial requests go to a synthetic target on your machine. Without [AgentSafe](https://github.com/decionis/agentsafe), all six get through. With it enforcing, none do. Nothing real is called. Needs Node.js 22.14 or later.
 
-**Also building**
+No Node? [Inspect a signed decision in the sandbox](https://decionis.com/sandbox).
 
-- [proxies](https://github.com/ocularminds/proxies): proves a phone is on site before a QR-code action is allowed
-- [blazra](https://github.com/ocularminds/blazra): keeps one Kubernetes Deployment's image up to date, with access to nothing else
+#### Available through
 
-**Merged upstream:** [LangChain docs](https://github.com/langchain-ai/docs/pull/8866) · [Envoy Gateway docs](https://github.com/envoyproxy/gateway/pull/9714) · [Decionis CLI on WinGet](https://github.com/microsoft/winget-pkgs/pull/513579)
+[LangChain docs](https://github.com/langchain-ai/docs/pull/8866) · [Envoy Gateway docs](https://github.com/envoyproxy/gateway/pull/9714) · [WinGet](https://github.com/microsoft/winget-pkgs/pull/513579)
 
-[Try the sandbox](https://decionis.com/sandbox) · [LinkedIn](https://www.linkedin.com/in/festusjejelowo)
+Stuck on sign-offs or approval queues? [Message me on LinkedIn](https://www.linkedin.com/in/festusjejelowo).
